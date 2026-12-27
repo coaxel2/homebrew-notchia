@@ -1,6 +1,6 @@
 cask "notchia" do
-  version "2.9.32"
-  sha256 "249132a55a3277b5f492d0484e9eb7bef0e10ec54a1210ea7a08d80697da99b4"
+  version "2.9.33"
+  sha256 "6022c7a39bf29163a948807c9c4b574a52c8f81c84c588e38eb2561731a4ee71"
 
   url "https://github.com/coaxel2/NotchIA/releases/download/v#{version}/NotchIA.dmg"
   name "NotchIA"
